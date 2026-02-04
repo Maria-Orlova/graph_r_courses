@@ -3,7 +3,7 @@
     "path": "~/GitHub/graph_r_courses/main.R",
     "project_path": "main.R",
     "type": "r_source",
-    "hash": "1107520373",
+    "hash": "2325433048",
     "contents": "",
     "dirty": false,
     "created": 1770216109224.0,
@@ -12,15 +12,15 @@
     "properties": {
         "source_window_id": "",
         "Source": "Source",
-        "cursorPosition": "11,0",
+        "cursorPosition": "14,58",
         "scrollLine": "0"
     },
     "folds": "",
-    "lastKnownWriteTime": 1770217094,
+    "lastKnownWriteTime": 1770218285,
     "encoding": "UTF-8",
     "collab_server": "",
     "source_window": "",
-    "last_content_update": 1770217094759,
+    "last_content_update": 1770218285323,
     "read_only": false,
     "read_only_alternatives": []
 }
