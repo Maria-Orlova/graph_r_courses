@@ -3,9 +3,9 @@
     "path": "~/GitHub/graph_r_courses/main.R",
     "project_path": "main.R",
     "type": "r_source",
-    "hash": "0",
+    "hash": "1107520373",
     "contents": "",
-    "dirty": true,
+    "dirty": false,
     "created": 1770216109224.0,
     "source_on_save": false,
     "relative_order": 1,
@@ -16,11 +16,11 @@
         "scrollLine": "0"
     },
     "folds": "",
-    "lastKnownWriteTime": 1770216109,
+    "lastKnownWriteTime": 1770217094,
     "encoding": "UTF-8",
     "collab_server": "",
     "source_window": "",
-    "last_content_update": 1770216687758,
+    "last_content_update": 1770217094759,
     "read_only": false,
     "read_only_alternatives": []
 }
